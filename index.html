@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff1f7">
+  <meta name="description" content="Plataformas saya: combos especiales y cuentas individuales de Netflix, Disney+, Prime Video, HBO Max, ViX, Crunchyroll y más al mejor precio en COP. Envía tu pedido directo por WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:title" content="Plataformas saya — Más entretenimiento, mejor precio">
+  <meta property="og:description" content="Combos de 2, 3 y 4 plataformas y cuentas individuales desde $5.000 COP. Arma tu carrito y pide por WhatsApp al 315 894 8875.">
+  <title>Plataformas saya — Combos y plataformas de streaming</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 28'%3E%3Cpath d='M3 24 L1.5 7 L10 13 L17 2 L24 13 L32.5 7 L31 24 Z' fill='%23ffc83d' stroke='%232b0b3f' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body id="top">
+
+<!-- ======== BARRA SUPERIOR ======== -->
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand script" href="#top" aria-label="Plataformas saya, inicio">
+      <svg width="34" height="28" viewBox="0 0 34 28" aria-hidden="true">
+        <path d="M3 24 L1.5 7 L10 13 L17 2 L24 13 L32.5 7 L31 24 Z" fill="#ffc83d" stroke="#2b0b3f" stroke-width="2" stroke-linejoin="round"></path>
+      </svg>
+      <span>Plataformas saya</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Secciones">
+      <a href="#combos">Combos</a>
+      <a href="#individuales">Individuales</a>
+      <a href="#como">Cómo comprar</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button type="button" class="cart-btn" id="openCartBtn" aria-label="Abrir carrito de compras">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"></path>
+          <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+        </svg>
+        <span class="lbl">Carrito</span>
+        <span class="badge" id="navCartBadge" hidden>0</span>
+      </button>
+
+      <button type="button" class="menu-btn" id="menuToggleBtn" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobileMenu">
+        <svg id="menuIconOpen" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"></path>
+        </svg>
+        <svg id="menuIconClose" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" hidden>
+          <path d="M6 6l12 12M18 6 6 18"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Menú móvil" hidden>
+    <div class="mobile-menu-links">
+      <a href="#combos" data-mobile-link>Combos especiales <span>→</span></a>
+      <a href="#individuales" data-mobile-link>Plataformas individuales <span>→</span></a>
+      <a href="#como" data-mobile-link>Cómo comprar <span>→</span></a>
+      <a href="https://wa.me/573158948875" target="_blank" rel="noopener" class="mm-wa" data-mobile-link>
+        WhatsApp: 315 894 8875 <span>↗</span>
+      </a>
+    </div>
+  </nav>
+</header>
+
+<main>
+<!-- ======== HERO ======== -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">
+        <i>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#2b0b3f" aria-hidden="true">
+            <path d="M13 2 4 14h6l-1 8 9-12h-6z"></path>
+          </svg>
+        </i>
+        Activación rápida y segura
+      </span>
+
+      <h1 class="h1 display">
+        <span class="w">Más</span>
+        <span class="w">entretenimiento,</span><br>
+        <span class="sc script">mejor precio
+          <svg viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M4 12 C 60 2, 150 18, 296 6" fill="none" stroke="#ffc83d" stroke-width="6" stroke-linecap="round"></path>
+          </svg>
+        </span>
+      </h1>
+
+      <p class="lead">Netflix, Prime Video, Disney+, HBO Max, ViX y mucho más. Arma tu combo, agrégalo al carrito y envía tu pedido directo a nuestro WhatsApp.</p>
+
+      <div class="cta">
+        <a class="btn" href="#combos">Ver combos</a>
+        <a class="btn btn-ghost" href="#individuales">Plataformas individuales</a>
+      </div>
+
+      <div class="trust">
+        <span>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d6107a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6z"></path>
+            <path d="m8.5 12 2.5 2.5 4.5-5"></path>
+          </svg>
+          100% seguridad
+        </span>
+        <span>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d6107a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M13 2 4 14h6l-1 8 9-12h-6z"></path>
+          </svg>
+          Entrega inmediata
+        </span>
+        <span>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d6107a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 14v-2a8 8 0 0 1 16 0v2"></path>
+            <rect x="3" y="14" width="4" height="6" rx="1.5"></rect>
+            <rect x="17" y="14" width="4" height="6" rx="1.5"></rect>
+          </svg>
+          Atención personalizada
+        </span>
+      </div>
+    </div>
+
+    <div class="hv" aria-hidden="true">
+      <div class="hv-blob"></div>
+      <div class="hv-blob2"></div>
+      <span class="tb fl f1 p-netflix"><span class="tm">N</span></span>
+      <span class="tb fl f2 p-disney"><span class="tm">D+</span></span>
+      <span class="tb fl f3 p-prime"><span class="tm">prime</span></span>
+      <span class="tb fl f4 p-vix"><span class="tm">ViX</span></span>
+      <span class="tb fl f5 p-hbo"><span class="tm">max</span></span>
+      <span class="tb fl f6 p-crunchyroll"><span class="tm">cr</span></span>
+
+      <div class="spin-wrap">
+        <svg class="spin" viewBox="0 0 200 200">
+          <defs>
+            <path id="ring" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"></path>
+          </defs>
+          <text>
+            <textPath href="#ring" textLength="496" lengthAdjust="spacing">ACTIVACIÓN RÁPIDA • 100% SEGURO • SOPORTE PERSONAL •</textPath>
+          </text>
+        </svg>
+        <div class="spin-heart">
+          <svg width="34%" viewBox="0 0 24 24" fill="#d6107a" stroke="#2b0b3f" stroke-width="1.6" stroke-linejoin="round">
+            <path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"></path>
+          </svg>
+        </div>
+      </div>
+
+      <svg class="spark sp1" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path>
+      </svg>
+      <svg class="spark sp2" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path>
+      </svg>
+      <svg class="spark sp3" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path>
+      </svg>
+
+      <div class="hero-ticket">
+        <div class="ht-top">
+          <span>Combo Nº 17</span>
+          <span>3 plataformas</span>
+        </div>
+        <div class="tiles">
+          <span class="tb p-netflix"><span class="tm">N</span></span>
+          <span class="tb p-disney"><span class="tm">D+</span></span>
+          <span class="tb p-prime"><span class="tm">prime</span></span>
+        </div>
+        <div class="ht-name">Netflix + Disney+ + Prime Video</div>
+        <div class="perf"></div>
+        <div class="ht-bottom">
+          <span class="ht-price">$25.000</span>
+          <span class="script" style="color: #d6107a; font-size: clamp(16px, 2.2vw, 22px)">mi plan</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======== CINTA MARQUEE ======== -->
+<div class="band-wrap" aria-hidden="true">
+  <div class="band">
+    <div class="band-track">
+      <div class="band-group">
+        <span>Netflix</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>Prime Video</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>Disney+</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>HBO Max</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>ViX</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>Crunchyroll</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>Paramount+</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>Apple TV</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>Plex</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>IPTV</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>Canva Edu</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>YouTube</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>Viki</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+      </div>
+      <div class="band-group">
+        <span>Netflix</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>Prime Video</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>Disney+</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>HBO Max</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>ViX</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>Crunchyroll</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>Paramount+</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>Apple TV</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>Plex</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>IPTV</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>Canva Edu</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>YouTube</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+        <span>Viki</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#ffc83d"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"></path></svg>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ======== COMBOS ======== -->
+<section class="sec combos" id="combos">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker script">Combos especiales</span>
+      <h2 class="h2 display">Más entretenimiento, mejor precio</h2>
+      <p class="sub">Combos de 2, 3 y 4 plataformas pensados para ti. Filtra por la plataforma que más ves.</p>
+    </div>
+
+    <div class="chips" id="comboChips" role="group" aria-label="Filtrar combos por plataforma"></div>
+
+    <div class="filter-toolbar">
+      <div class="filter-meta">
+        <p class="count" id="comboCount" aria-live="polite">32 combos</p>
+        <div class="size-pills" id="comboSizePills" role="group" aria-label="Filtrar por cantidad de plataformas">
+          <button type="button" class="size-pill on" data-size="0" aria-pressed="true">Todas</button>
+          <button type="button" class="size-pill" data-size="2" aria-pressed="false">2 plat.</button>
+          <button type="button" class="size-pill" data-size="3" aria-pressed="false">3 plat.</button>
+          <button type="button" class="size-pill" data-size="4" aria-pressed="false">4 plat.</button>
+        </div>
+      </div>
+
+      <div class="search-box">
+        <label class="sr-only" for="comboSearch">Buscar combo o plataforma</label>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m20 20-3.5-3.5"></path>
+        </svg>
+        <input id="comboSearch" type="search" placeholder="Buscar combo (ej: ESPN)...">
+        <button type="button" class="search-clear" id="comboSearchClear" aria-label="Limpiar búsqueda de combos" hidden>×</button>
+      </div>
+    </div>
+
+    <div class="grid-t" id="combosGrid"></div>
+    <div class="no-results" id="combosEmpty" hidden>
+      <span class="script">No encontramos combos con ese filtro</span>
+      <p>Prueba cambiando la plataforma o limpiando la búsqueda para ver todos los combos disponibles.</p>
+      <button type="button" class="btn btn-sm" id="resetComboFilterBtn">Ver todos los combos</button>
+    </div>
+  </div>
+</section>
+
+<!-- ======== INDIVIDUALES ======== -->
+<section class="sec" id="individuales">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker script">Plataformas individuales</span>
+      <h2 class="h2 display">Tu entretenimiento favorito, al mejor precio</h2>
+      <p class="sub">Elige solo la que quieres. Entrega inmediata, atención personalizada y soporte si algo falla.</p>
+    </div>
+
+    <div class="singles-toolbar">
+      <p class="singles-count" id="singlesCount" aria-live="polite">18 plataformas</p>
+      <div class="search-box search-box-light">
+        <label class="sr-only" for="singleSearch">Buscar plataforma individual</label>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m20 20-3.5-3.5"></path>
+        </svg>
+        <input id="singleSearch" type="search" placeholder="Buscar plataforma (ej: Canva)...">
+        <button type="button" class="search-clear" id="singleSearchClear" aria-label="Limpiar búsqueda de plataformas" hidden>×</button>
+      </div>
+    </div>
+
+    <div class="grid-s" id="singlesGrid"></div>
+    <div class="no-results light" id="singlesEmpty" hidden>
+      <span class="script">Sin resultados</span>
+      <p>No encontramos plataformas individuales con ese texto.</p>
+      <button type="button" class="btn btn-sm" id="resetSingleFilterBtn">Ver todas las plataformas</button>
+    </div>
+  </div>
+</section>
+
+<!-- ======== CÓMO COMPRAR ======== -->
+<section class="sec how" id="como">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker script">Así de fácil</span>
+      <h2 class="h2 display">Compra en tres pasos</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="n">1</span>
+        <h3>Elige tu plan</h3>
+        <p>Agrega al carrito los combos o plataformas que quieras. Puedes ajustar las cantidades cuando quieras.</p>
+      </div>
+      <div class="step">
+        <span class="n">2</span>
+        <h3>Envía tu pedido</h3>
+        <p>Escribe tu nombre y toca el botón de WhatsApp. Te llega al chat con el detalle de tu compra y el total ya armados.</p>
+      </div>
+      <div class="step">
+        <span class="n">3</span>
+        <h3>Recibe tu activación</h3>
+        <p>Te respondemos por el mismo chat para coordinar el pago y activar tus plataformas de forma rápida y segura.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ======== PIE ======== -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="script" style="color: #ff3fa4; font-size: 30px">Plataformas saya</div>
+        <div class="big display">Mucho más que solo una plataforma.</div>
+      </div>
+      <div class="foot-cta">
+        <p>Escríbenos y elige tu combo favorito</p>
+        <a class="btn" href="https://wa.me/573158948875" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.3.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.5z"></path>
+          </svg>
+          315 894 8875
+        </a>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>Entrega inmediata</span>
+      <span>Seguro y confiable</span>
+      <span>Atención personalizada</span>
+      <span>Precios en pesos colombianos (COP)</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ======== BOTÓN FLOTANTE CARRITO (MÓVIL) ======== -->
+<button type="button" class="fab" id="fabCartBtn" aria-label="Ver carrito">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"></path>
+    <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+  </svg>
+  <span id="fabText">0 · $0</span>
+</button>
+
+<!-- ======== OVERLAY & DRAWER CARRITO ======== -->
+<div class="overlay" id="cartOverlay" aria-hidden="true"></div>
+
+<aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+  <div class="dr-head">
+    <h2 class="display" id="cartTitle">Tu carrito</h2>
+    <button type="button" class="x" id="closeCartBtn" aria-label="Cerrar carrito">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2b0b3f" stroke-width="2.8" stroke-linecap="round" aria-hidden="true">
+        <path d="M5 5l14 14M19 5 5 19"></path>
+      </svg>
+    </button>
+  </div>
+
+  <div class="empty" id="cartEmptyState">
+    <span class="script">Aún no hay nada</span>
+    <p>Agrega un combo o una plataforma y aquí verás tu pedido con el total.</p>
+    <a class="btn" href="#combos" id="emptyGoCombos">Ver combos</a>
+  </div>
+
+  <div class="dr-body" id="cartBody" hidden>
+    <div class="dr-actions-top">
+      <span id="drawerItemSummary">0 productos</span>
+      <button type="button" class="clear-all" id="clearCartBtn">Vaciar carrito</button>
+    </div>
+
+    <ul id="cartLines"></ul>
+
+    <form class="form" id="orderForm" onsubmit="return false;">
+      <label for="cname">Tu nombre</label>
+      <input id="cname" type="text" autocomplete="name" placeholder="Ej: María Gómez" maxlength="80">
+      <label for="cnote">Nota para el pedido (opcional)</label>
+      <textarea id="cnote" placeholder="Ej: prefiero el perfil con nombre Maria" maxlength="300"></textarea>
+    </form>
+  </div>
+
+  <div class="dr-foot" id="cartFoot" hidden>
+    <div class="total">
+      <span>Total a pagar</span>
+      <span id="cartTotalValue">$0</span>
+    </div>
+
+    <a class="btn btn-wa" id="waSendLink" href="https://wa.me/573158948875" target="_blank" rel="noopener" hidden>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.3.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.5z"></path>
+      </svg>
+      Enviar pedido por WhatsApp
+    </a>
+
+    <button type="button" class="btn btn-wa" id="waSendDisabled" disabled>Enviar pedido por WhatsApp</button>
+    <p class="hint" id="nameHint">Escribe tu nombre para poder enviar el pedido.</p>
+
+    <button type="button" class="btn btn-copy" id="copyOrderBtn" hidden>Copiar resumen del pedido</button>
+
+    <div class="sent" id="sentBanner" hidden>
+      Se abrió WhatsApp con tu pedido. Solo falta enviar el mensaje y te respondemos enseguida.
+      <br>
+      <button type="button" id="newOrderBtn">Vaciar carrito y empezar otro pedido</button>
+    </div>
+  </div>
+</aside>
+
+<div class="toast" id="toastEl" role="status" aria-live="polite"></div>
+
+<script src="./app.js" defer></script>
+</body>
+</html>
